@@ -4,8 +4,8 @@ const buttons = document.querySelectorAll(".button");
 const equal = document.querySelector(".equals");
 const clear = document.querySelector(".clear");
 
-buttons.forEach(function (button) {
-  button.addEventListener("click", function (event) {
+buttons.forEach((button)=> {
+  button.addEventListener("click",  (event)=> {
     const value = event.target.textContent;
     if (value !== "=" && value !== "C") {
       displayElement.textContent += value;
@@ -13,13 +13,13 @@ buttons.forEach(function (button) {
   });
 });
 
-equal.addEventListener("click", function () {
+equal.addEventListener("click",  ()=> {
   if (displayElement.textContent !== "") {
     displayElement.textContent = eval(displayElement.textContent);
   }
 });
 
-clear.addEventListener("click", function () {
+clear.addEventListener("click",  ()=> {
   displayElement.textContent = "";
 });
 
